@@ -107,4 +107,8 @@ which method is best.
 
 ## Change log
 
-(none)
+1. 2026-12-29, before the final run: added a side check (`friendly.py`). Daily
+   bars don't show whether the stop or target was hit first, and in the practice
+   years that assumption moved the SMC average from -0.07% to -0.21% per trade.
+   The side check repeats question 1 with ties going to the target and the
+   target allowed on the entry day. The main result still uses rules 7 and 9.
