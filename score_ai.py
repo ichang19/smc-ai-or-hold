@@ -83,5 +83,5 @@ if __name__ == "__main__":
     if len(answers) != need:
         raise SystemExit(f"{len(answers)} of {need} answers so far. Run ask_ai.py again first.")
     res = score(answers, e.load(True))
-    (e.Path(__file__).parent / "out" / ("ai_result_opus.json" if ask_ai.OPUS else "ai_result.json")).write_text(json.dumps(res, indent=1))
+    (e.Path(__file__).parent / "out" / ask_ai.ANSWERS.replace("answers", "result").replace("jsonl", "json")).write_text(json.dumps(res, indent=1))
     print(json.dumps(res, indent=1))

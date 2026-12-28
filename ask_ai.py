@@ -1,6 +1,7 @@
 """Study 1, Method 3: asks the AI for up to 10 ETFs each week, using only prices up to that week's last close.
 Run on your own computer: python3 study/ask_ai.py          (about 60 short calls; saves each answer; safe to run again)
 Second model (Claude Opus 4.5):  python3 study/ask_ai.py --opus
+Same, with room to finish its answers:  python3 study/ask_ai.py --opus --long
 See one question without calling the AI:  python3 study/ask_ai.py --show
 The API key is read from the parent folder's .env file on this computer and sent only to api.anthropic.com."""
 import csv, json, subprocess, sys, time
@@ -8,9 +9,10 @@ from datetime import date
 from pathlib import Path
 
 HERE = Path(__file__).parent
-OPUS = "--opus" in sys.argv
+OPUS, LONG = "--opus" in sys.argv, "--long" in sys.argv
 MODEL, FIRST_TRADE = "claude-opus-4-5-20251101" if OPUS else "claude-haiku-4-5-20251001", "2025-10-06"
-ANSWERS = "ai_answers_opus.jsonl" if OPUS else "ai_answers.jsonl"
+ANSWERS = f"ai_answers{'_opus' * OPUS}{'_long' * LONG}.jsonl"
+MAX_TOKENS = 4000 if LONG else 300
 NAMES = dict(XLB="US materials", XLE="US energy", XLF="US financials", XLI="US industrials", XLK="US technology", XLP="US consumer staples", XLU="US utilities",
              XLV="US health care", XLY="US consumer discretionary", EWJ="Japan", EWG="Germany", EWU="United Kingdom", EWC="Canada", EWA="Australia", EWZ="Brazil",
              EWH="Hong Kong", EWT="Taiwan", EWY="South Korea", EWS="Singapore", EWW="Mexico", EWL="Switzerland", EWQ="France", EWP="Spain", EWI="Italy",
@@ -73,12 +75,12 @@ def api_key():
 
 
 def ask(prompt, key):
-    body = json.dumps(dict(model=MODEL, max_tokens=300, temperature=0, messages=[dict(role="user", content=prompt)]))
+    body = json.dumps(dict(model=MODEL, max_tokens=MAX_TOKENS, temperature=0, messages=[dict(role="user", content=prompt)]))
     head = f'header = "x-api-key: {key}"\nheader = "anthropic-version: 2023-06-01"\nheader = "content-type: application/json"\n'
     tmp = HERE / "out" / "ask_body.json"
     tmp.write_text(body)
     for n in range(6):
-        r = subprocess.run(["curl", "-sS", "-m", "90", "-K", "-", "--data-binary", f"@{tmp}", "https://api.anthropic.com/v1/messages"], input=head, capture_output=True, text=True)
+        r = subprocess.run(["curl", "-sS", "-m", "180", "-K", "-", "--data-binary", f"@{tmp}", "https://api.anthropic.com/v1/messages"], input=head, capture_output=True, text=True)
         try:
             got = json.loads(r.stdout)
         except ValueError:

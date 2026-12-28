@@ -127,3 +127,12 @@ which method is best.
    - Also reported, not pass marks: Haiku 4.5's return, the no-AI rule of picking the ETFs that rose
      most over the past 3 months, and the result without South Korea and Taiwan.
    - One run only, and it is reported whatever it shows. No other model is tried after this.
+4. 2026-12-29, after the first Opus 4.5 run was scored: 38 of its 60 answers were cut off by the
+   300-token answer limit in `ask_ai.py`, so most weeks it never got to give its picks. That limit was
+   set for Haiku, which answers briefly. The first run failed (72.0% of random portfolios did as well)
+   and stays in the results, but it can't show how good the model's picks are.
+   - One repeat, with the limit raised to 4,000 tokens. Nothing else changes: same model, prompt,
+     temperature, weeks, prices, scoring and 2.5% pass mark. The prediction stays the one written before
+     the first run.
+   - Both runs are reported. The repeat was decided after seeing the first score, and the report says so.
+   - Nothing is repeated after this, whatever it shows.
