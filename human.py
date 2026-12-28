@@ -8,6 +8,7 @@ import numpy as np
 import study3_v2 as s
 
 SHOW, WAIT, SETS, SEED = 150, 60, 1000, 20261231
+USED = 25  # charts scored, out of the 100 picked (RULES_4.md, change log 4)
 EVIDENCE = dict(o="order block", f="fair value gap", t="trend line", c="channel", s="liquidity sweep", m="macro", x="other")
 
 
@@ -95,7 +96,7 @@ def play(b, i, t, side=None):
 
 def score(text, final=True):
     key = [k for k in json.loads((s.HERE / "out" / "human_key.json").read_text()) if k["kind"] == "scored"]
-    data, answers, rng = s.load("4h", final), read(text), np.random.default_rng(SEED)
+    data, answers, rng = s.load("4h", final), {n: t for n, t in read(text).items() if n <= USED}, np.random.default_rng(SEED)
     begin, events = s.hours_of("2022-01-01"), s.event_days()
     rows, rand, flips = [], [], []
     for n, t in answers.items():
@@ -131,9 +132,10 @@ if __name__ == "__main__":
             sys.exit("The charts are already picked.")
         pick_charts()
     else:
-        res = score(open(sys.argv[2]).read())
-        missing = 100 - res["answered"]
+        text = open(sys.argv[2]).read()
+        missing = USED - len([n for n in read(text) if n <= USED])
         if missing:
-            sys.exit(f"{missing} charts have no answer yet. Scoring waits for all 100.")
+            sys.exit(f"{missing} charts have no answer yet. Scoring waits for all {USED}.")
+        res = score(text)
         (s.HERE / "out" / "human_result.json").write_text(json.dumps(res, indent=1))
         print(json.dumps({k: v for k, v in res.items() if k != "rows"}, indent=1))

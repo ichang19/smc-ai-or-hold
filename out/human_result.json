@@ -1,0 +1,191 @@
+{
+ "answered": 25,
+ "skipped": 8,
+ "trades": 17,
+ "filled": 13,
+ "avg": 0.8032329762468213,
+ "win_rate": 0.5384615384615384,
+ "random_avg": -0.026977678794916155,
+ "random_95": [
+  -0.798712480362876,
+  0.8098943532584967
+ ],
+ "share_as_good": 0.026,
+ "passed": true,
+ "coin_flip_side_share": 0.071,
+ "longs": {
+  "trades": 6,
+  "avg": 1.236308108152141
+ },
+ "shorts": {
+  "trades": 7,
+  "avg": 0.43202572032797587
+ },
+ "macro_near": {
+  "trades": 1,
+  "avg": 2.2977124084831697
+ },
+ "evidence": {
+  "order block": {
+   "trades": 7,
+   "avg": 0.2887501912146667
+  },
+  "fair value gap": {
+   "trades": 11,
+   "avg": 0.8697055773446035
+  },
+  "trend line": {
+   "trades": 7,
+   "avg": 0.21986635407490568
+  },
+  "channel": {
+   "trades": 8,
+   "avg": 1.1848883950180025
+  },
+  "liquidity sweep": {
+   "trades": 5,
+   "avg": 1.7279962761570005
+  },
+  "macro": {
+   "trades": 0,
+   "avg": null
+  },
+  "other": {
+   "trades": 0,
+   "avg": null
+  }
+ },
+ "one_kind": {
+  "trades": 0,
+  "avg": null
+ },
+ "two_kinds": {
+  "trades": 4,
+  "avg": 0.8117304086469763
+ },
+ "three_or_more": {
+  "trades": 9,
+  "avg": 0.7994563396245302
+ },
+ "rows": [
+  {
+   "chart": 1,
+   "side": 1,
+   "why": "oft",
+   "result": -1.0314150622805294,
+   "macro": false
+  },
+  {
+   "chart": 3,
+   "side": 1,
+   "why": "oftm",
+   "result": NaN,
+   "macro": true
+  },
+  {
+   "chart": 4,
+   "side": 1,
+   "why": "fc",
+   "result": NaN,
+   "macro": false
+  },
+  {
+   "chart": 5,
+   "side": 1,
+   "why": "ftc",
+   "result": 1.6721831968678258,
+   "macro": false
+  },
+  {
+   "chart": 6,
+   "side": -1,
+   "why": "fcs",
+   "result": 3.402664383561642,
+   "macro": false
+  },
+  {
+   "chart": 8,
+   "side": 1,
+   "why": "oftc",
+   "result": NaN,
+   "macro": false
+  },
+  {
+   "chart": 9,
+   "side": -1,
+   "why": "ofcs",
+   "result": 2.0643372483221527,
+   "macro": false
+  },
+  {
+   "chart": 10,
+   "side": 1,
+   "why": "tcs",
+   "result": -1.1828766284535537,
+   "macro": false
+  },
+  {
+   "chart": 11,
+   "side": -1,
+   "why": "of",
+   "result": -1.0423163265306132,
+   "macro": false
+  },
+  {
+   "chart": 15,
+   "side": 1,
+   "why": "oft",
+   "result": 2.204829846526608,
+   "macro": false
+  },
+  {
+   "chart": 17,
+   "side": -1,
+   "why": "os",
+   "result": 2.058143968871592,
+   "macro": false
+  },
+  {
+   "chart": 18,
+   "side": -1,
+   "why": "ft",
+   "result": -1.226320895522399,
+   "macro": false
+  },
+  {
+   "chart": 20,
+   "side": -1,
+   "why": "oftc",
+   "result": -1.1950483870967816,
+   "macro": false
+  },
+  {
+   "chart": 21,
+   "side": 1,
+   "why": "fc",
+   "result": 3.4574148877693256,
+   "macro": false
+  },
+  {
+   "chart": 23,
+   "side": -1,
+   "why": "ofts",
+   "result": NaN,
+   "macro": true
+  },
+  {
+   "chart": 24,
+   "side": 1,
+   "why": "ftcs",
+   "result": 2.2977124084831697,
+   "macro": true
+  },
+  {
+   "chart": 25,
+   "side": -1,
+   "why": "ofc",
+   "result": -1.037279949309761,
+   "macro": false
+  }
+ ]
+}

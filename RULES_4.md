@@ -12,7 +12,8 @@ liquidity sweeps, macro timing.
 
 ## The charts
 
-- 100 scored charts, plus 5 practice charts that don't count.
+- 25 scored charts, plus 5 practice charts that don't count. They are the first 25 of the 100
+  that `human.py` picked. Charts 26 to 100 aren't scored here, as a possible second set.
 - Each shows 150 four-hour candles and ends at the decision point. Nothing after it is in
   the page. Coin and date are hidden, and prices are rescaled so the last close is 100.
 - Scored charts: study 3's 12 coins, 2022-01-01 to 2026-11-30, chosen at random by
@@ -26,7 +27,7 @@ liquidity sweeps, macro timing.
 Long, short or skip. For a trade: entry (now, or a waiting order at a price), stop, target,
 and which evidence he used.
 
-- No looking up coins, dates or prices. No feedback until all 100 are in.
+- No looking up coins, dates or prices. No feedback until all 25 are in.
 - At most 25 charts per sitting, and not when tired. He can change an answer until he sends it.
 
 ## How a trade plays out
@@ -55,9 +56,8 @@ several, trades near macro events, and how many charts he skipped.
 
 ## What to expect
 
-With about 70 trades, only a large edge can show: roughly 0.3 to 0.4 times the risk per
-trade. A fail means "no large edge shown", not "no skill". A pass would need a second set
-of new charts, or live paper trading, to confirm it.
+This is a pilot. With about 17 trades, only an extreme edge can show: roughly 0.7 times the
+risk per trade. A fail means "no large edge shown", not "no skill". A pass would need the unscored charts, or live paper trading, to confirm it.
 
 ## Known limits
 
@@ -71,3 +71,14 @@ of new charts, or live paper trading, to confirm it.
    (it was written before he started and is otherwise unchanged). He asked Claude to look for
    patterns. Claude described only his choices, using what the page shows. No outcome was
    computed or shown. Charts 1 to 15 stay as marked (`answers_4_partial.txt`).
+2. 2026-12-29 03:32: cut from 100 to 50 scored charts at Ian's request, with 15 marked and no
+   outcome computed. The 40-trade line above stays, so a fail will probably be reported as
+   "not enough trades to tell".
+3. 2026-12-29: while checking that the scorer waits for all 50 answers, it worked out the first 15
+   results in memory before stopping. Nothing was shown or saved, and neither Ian nor Claude saw
+   them. It now stops before calculating anything.
+4. 2026-12-29 04:27: cut from 50 to 25 scored charts at Ian's request, before any result was seen.
+   With this few trades the study is a pilot, not a real test of skill.
+5. 2026-12-29, after scoring: two sentences about charts 26 to 100 reworded. They had said some of
+   those charts were never opened, which can't be known, since the first page held all 100. No
+   scoring rule changed.
