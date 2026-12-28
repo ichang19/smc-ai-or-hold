@@ -19,7 +19,8 @@ if __name__ == "__main__":
         if out.exists():
             print(f"{n}/24 {coin}: already there")
             continue
-        with ThreadPoolExecutor(8) as pool:
+        print(f"{n}/24 {coin}: downloading...", flush=True)
+        with ThreadPoolExecutor(4) as pool:
             rows = sorted({r[1:] for _, part in pool.map(g.month, [("15m", coin, y, m) for y, m in months]) for r in part})
         if not rows:
             missing.append(coin)

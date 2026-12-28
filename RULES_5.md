@@ -75,3 +75,10 @@ range, is back above it now, and had closed at least 0.5 range above it in the 4
 ## Change log
 
 (none)
+
+## Result (run once, 2026-12-29)
+
+**Fail.** Test coins: 8,206 trades, average -0.107 times the risk after costs, random trades -0.046,
+99.8% of random sets as good. Practice coins: 10,947 trades, -0.133, 99.9%. A separate replay
+matched all 10,947 practice trades. The study5.py used is fingerprinted in `out/study5_hashes.txt`;
+it was not yet in git when it ran. Rule testing ends here.

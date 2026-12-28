@@ -1,6 +1,6 @@
 """Downloads 4-hour and 1-hour price bars for 12 coins from Binance's public archive into data/crypto_4h.csv and crypto_1h.csv.
 Run on your own computer: python3 study/get_crypto.py   (no account or key needed; safe to run again)"""
-import csv, hashlib, io, os, subprocess, sys, zipfile
+import csv, hashlib, io, os, subprocess, sys, time, zipfile
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from pathlib import Path
@@ -11,15 +11,17 @@ BASE = os.environ.get("BASE", "https://data.binance.vision/data/spot/monthly/kli
 DATA = Path(__file__).parent / "data"
 
 
-def fetch(url):
-    """File content, or None if the archive has no such file."""
-    r = subprocess.run(["curl", "-sS", "--retry", "4", "-m", "60", "-w", "%{stderr}%{http_code}", url], capture_output=True)
-    code = r.stderr.decode()[-3:]
-    if code == "404":
-        return None
-    if r.returncode or code != "200":
-        raise RuntimeError(f"{url}: {r.stderr.decode()}")
-    return r.stdout
+def fetch(url, tries=8):
+    """File content, or None if the archive has no such file. Dropped connections are tried again after a pause."""
+    for n in range(tries):
+        r = subprocess.run(["curl", "-sS", "--connect-timeout", "15", "-m", "90", "-w", "%{stderr}%{http_code}", url], capture_output=True)
+        code = r.stderr.decode()[-3:]
+        if code == "404":
+            return None
+        if r.returncode == 0 and code == "200":
+            return r.stdout
+        time.sleep(min(2 ** n, 30))
+    raise RuntimeError(f"{url}: {r.stderr.decode()}")
 
 
 def month(job):
