@@ -1,6 +1,5 @@
-"""Study 3 (RULES_3.md): SMC on 4-hour and 1-hour crypto.
-python3 study3.py           build period only (up to 2021)
-python3 study3.py --final   the one real test, 2022 to 2026"""
+"""Study 3, version 1: retired after the build years, never run on the test years. See study3_v2.py.
+Version 2 reuses the loading and exit code here. python3 study3.py repeats the build-year run (up to 2021)."""
 from __future__ import annotations
 
 import collections, json, sys
@@ -233,7 +232,9 @@ def run(size, final):
 
 
 if __name__ == "__main__":
-    final = "--final" in sys.argv
+    if "--final" in sys.argv:
+        sys.exit("Version 1 is retired. Use study3_v2.py.")
+    final = False
     out = Path(__file__).parent / "out" / f"study3_{'final' if final else 'build'}.json"
     if final and out.exists():
         sys.exit(f"The final test was already run. See {out}")
