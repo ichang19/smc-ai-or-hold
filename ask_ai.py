@@ -1,5 +1,6 @@
 """Study 1, Method 3: asks the AI for up to 10 ETFs each week, using only prices up to that week's last close.
 Run on your own computer: python3 study/ask_ai.py          (about 60 short calls; saves each answer; safe to run again)
+Second model (Claude Opus 4.5):  python3 study/ask_ai.py --opus
 See one question without calling the AI:  python3 study/ask_ai.py --show
 The API key is read from the parent folder's .env file on this computer and sent only to api.anthropic.com."""
 import csv, json, subprocess, sys, time
@@ -7,7 +8,9 @@ from datetime import date
 from pathlib import Path
 
 HERE = Path(__file__).parent
-MODEL, FIRST_TRADE = "claude-haiku-4-5-20251001", "2025-10-06"
+OPUS = "--opus" in sys.argv
+MODEL, FIRST_TRADE = "claude-opus-4-5-20251101" if OPUS else "claude-haiku-4-5-20251001", "2025-10-06"
+ANSWERS = "ai_answers_opus.jsonl" if OPUS else "ai_answers.jsonl"
 NAMES = dict(XLB="US materials", XLE="US energy", XLF="US financials", XLI="US industrials", XLK="US technology", XLP="US consumer staples", XLU="US utilities",
              XLV="US health care", XLY="US consumer discretionary", EWJ="Japan", EWG="Germany", EWU="United Kingdom", EWC="Canada", EWA="Australia", EWZ="Brazil",
              EWH="Hong Kong", EWT="Taiwan", EWY="South Korea", EWS="Singapore", EWW="Mexico", EWL="Switzerland", EWQ="France", EWP="Spain", EWI="Italy",
@@ -91,7 +94,7 @@ def ask(prompt, key):
 
 if __name__ == "__main__":
     prices = load()
-    days, file = decision_days(prices), HERE / "out" / "ai_answers.jsonl"
+    days, file = decision_days(prices), HERE / "out" / ANSWERS
     if "--show" in sys.argv:
         print(PROMPT.format(held="nothing (cash)", table=table(prices, days[0])), f"\n\n[{len(days)} weekly questions, {days[0]} to {days[-1]}]")
         sys.exit()

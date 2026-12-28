@@ -7,7 +7,7 @@ import pandas as pd
 import engine as e
 import score_ai as s
 
-A = [json.loads(x) for x in open(e.Path(__file__).parent / "out" / "ai_answers.jsonl")]
+A = [json.loads(x) for x in open(e.Path(__file__).parent / "out" / s.ask_ai.ANSWERS)]
 data = e.load(True)
 o, c = s.panel(data, "o"), s.panel(data, "c")
 rate, days, dates = e.tbill(data, o.index.to_numpy()), [a["day"] for a in A], list(o.index)

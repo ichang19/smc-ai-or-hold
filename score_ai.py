@@ -1,4 +1,5 @@
-"""Scores study 1, Method 3 from out/ai_answers.jsonl: AI picks against random picks, holding and SMC. python3 score_ai.py"""
+"""Scores study 1, Method 3 from out/ai_answers.jsonl: AI picks against random picks, holding and SMC. python3 score_ai.py
+Second model (Claude Opus 4.5): python3 score_ai.py --opus"""
 import json
 
 import numpy as np
@@ -8,7 +9,7 @@ import ask_ai
 import engine as e
 
 COST, SETS, SEED = 0.0005, 1000, 20261229
-PRICE = (1e-6, 5e-6)   # dollars per input and output token assumed for this model
+PRICE = (5e-6, 25e-6) if ask_ai.OPUS else (1e-6, 5e-6)   # dollars per input and output token assumed for this model
 
 
 def panel(data, field):
@@ -77,10 +78,10 @@ def score(answers, data):
 
 
 if __name__ == "__main__":
-    answers = [json.loads(x) for x in open(e.Path(__file__).parent / "out" / "ai_answers.jsonl")]
+    answers = [json.loads(x) for x in open(e.Path(__file__).parent / "out" / ask_ai.ANSWERS)]
     need = len(ask_ai.decision_days(ask_ai.load()))
     if len(answers) != need:
         raise SystemExit(f"{len(answers)} of {need} answers so far. Run ask_ai.py again first.")
     res = score(answers, e.load(True))
-    (e.Path(__file__).parent / "out" / "ai_result.json").write_text(json.dumps(res, indent=1))
+    (e.Path(__file__).parent / "out" / ("ai_result_opus.json" if ask_ai.OPUS else "ai_result.json")).write_text(json.dumps(res, indent=1))
     print(json.dumps(res, indent=1))

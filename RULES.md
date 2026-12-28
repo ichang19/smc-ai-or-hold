@@ -117,3 +117,13 @@ which method is best.
    trades on 2025-10-06. An empty list means cash. Random portfolios hold as many ETFs as the AI each
    week and also keep as many from the week before, so trading costs don't favor either side. The AI
    "beats luck" only if fewer than 5% of them do as well. Studies 1 to 5 were already finished.
+3. 2026-12-29, after the Haiku 4.5 result was known and before Opus 4.5 was asked anything: one more
+   model, `claude-opus-4-5-20251101`, to see whether a stronger model does better. Only the model
+   changes; the prompt, settings, weeks, prices and scoring stay the same. Anthropic lists its training
+   data as ending in August 2025, before the first trade. The model itself is dated 2025-11-01, so this
+   relies on that published date. Newer models trained on later data are not used.
+   - This is a second try on the same weeks, so the pass mark is stricter: fewer than 2.5% of random
+     portfolios do as well.
+   - Also reported, not pass marks: Haiku 4.5's return, the no-AI rule of picking the ETFs that rose
+     most over the past 3 months, and the result without South Korea and Taiwan.
+   - One run only, and it is reported whatever it shows. No other model is tried after this.
