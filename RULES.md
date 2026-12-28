@@ -112,3 +112,8 @@ which method is best.
    years that assumption moved the SMC average from -0.07% to -0.21% per trade.
    The side check repeats question 1 with ties going to the target and the
    target allowed on the entry day. The main result still uses rules 7 and 9.
+2. 2026-12-29, before the AI (Method 3) was asked anything: the fixed prompt is `PROMPT` in
+   `ask_ai.py`, and the scoring is `score_ai.py`. The first decision uses the close of 2025-10-03 and
+   trades on 2025-10-06. An empty list means cash. Random portfolios hold as many ETFs as the AI each
+   week and also keep as many from the week before, so trading costs don't favor either side. The AI
+   "beats luck" only if fewer than 5% of them do as well. Studies 1 to 5 were already finished.
