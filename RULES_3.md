@@ -69,6 +69,12 @@ Reported but not decisive: how much of the average risk per trade goes to costs,
 results by year, costs at 0.075%, and a side check where
 ties go to the target and an entry-bar target counts if the trade opened at the open.
 
+**Compared with holding** (reported, not part of the pass mark): each coin gets 1/12 of
+the starting money. Holding buys every coin at the first open of the test period and
+keeps it. SMC uses a coin's whole share for each of its trades and sits in cash, earning
+nothing, in between. Reported for both: total return, worst drop, and share of time
+invested.
+
 ## Known limits
 
 - This is the third SMC study. Even with no edge, three tries at 5% give about a 14%
@@ -82,4 +88,4 @@ ties go to the target and an entry-bar target counts if the trade opened at the 
 
 ## Change log
 
-(none)
+1. 2026-12-29, before any returns were computed: added the comparison with holding.
