@@ -1,0 +1,527 @@
+[
+ {
+  "kind": "practice",
+  "coin": "XRP",
+  "bar": 4869
+ },
+ {
+  "kind": "practice",
+  "coin": "IOTA",
+  "bar": 1788
+ },
+ {
+  "kind": "practice",
+  "coin": "BTC",
+  "bar": 6206
+ },
+ {
+  "kind": "practice",
+  "coin": "BTC",
+  "bar": 2111
+ },
+ {
+  "kind": "practice",
+  "coin": "EOS",
+  "bar": 4402
+ },
+ {
+  "kind": "scored",
+  "coin": "NEO",
+  "bar": 14127
+ },
+ {
+  "kind": "scored",
+  "coin": "XLM",
+  "bar": 10858
+ },
+ {
+  "kind": "scored",
+  "coin": "ETC",
+  "bar": 9085
+ },
+ {
+  "kind": "scored",
+  "coin": "EOS",
+  "bar": 13973
+ },
+ {
+  "kind": "scored",
+  "coin": "BNB",
+  "bar": 13664
+ },
+ {
+  "kind": "scored",
+  "coin": "LTC",
+  "bar": 11226
+ },
+ {
+  "kind": "scored",
+  "coin": "IOTA",
+  "bar": 10454
+ },
+ {
+  "kind": "scored",
+  "coin": "EOS",
+  "bar": 9383
+ },
+ {
+  "kind": "scored",
+  "coin": "ADA",
+  "bar": 17741
+ },
+ {
+  "kind": "scored",
+  "coin": "EOS",
+  "bar": 9678
+ },
+ {
+  "kind": "scored",
+  "coin": "XLM",
+  "bar": 12643
+ },
+ {
+  "kind": "scored",
+  "coin": "LTC",
+  "bar": 15597
+ },
+ {
+  "kind": "scored",
+  "coin": "NEO",
+  "bar": 17324
+ },
+ {
+  "kind": "scored",
+  "coin": "NEO",
+  "bar": 10196
+ },
+ {
+  "kind": "scored",
+  "coin": "IOTA",
+  "bar": 18253
+ },
+ {
+  "kind": "scored",
+  "coin": "XLM",
+  "bar": 10122
+ },
+ {
+  "kind": "scored",
+  "coin": "ADA",
+  "bar": 13737
+ },
+ {
+  "kind": "scored",
+  "coin": "ETC",
+  "bar": 10859
+ },
+ {
+  "kind": "scored",
+  "coin": "LTC",
+  "bar": 18619
+ },
+ {
+  "kind": "scored",
+  "coin": "ETH",
+  "bar": 19073
+ },
+ {
+  "kind": "scored",
+  "coin": "BTC",
+  "bar": 13042
+ },
+ {
+  "kind": "scored",
+  "coin": "LTC",
+  "bar": 11033
+ },
+ {
+  "kind": "scored",
+  "coin": "IOTA",
+  "bar": 9938
+ },
+ {
+  "kind": "scored",
+  "coin": "LTC",
+  "bar": 15314
+ },
+ {
+  "kind": "scored",
+  "coin": "NEO",
+  "bar": 16031
+ },
+ {
+  "kind": "scored",
+  "coin": "IOTA",
+  "bar": 11916
+ },
+ {
+  "kind": "scored",
+  "coin": "BTC",
+  "bar": 13255
+ },
+ {
+  "kind": "scored",
+  "coin": "TRX",
+  "bar": 16021
+ },
+ {
+  "kind": "scored",
+  "coin": "BNB",
+  "bar": 15034
+ },
+ {
+  "kind": "scored",
+  "coin": "BTC",
+  "bar": 10471
+ },
+ {
+  "kind": "scored",
+  "coin": "BNB",
+  "bar": 12252
+ },
+ {
+  "kind": "scored",
+  "coin": "ADA",
+  "bar": 15890
+ },
+ {
+  "kind": "scored",
+  "coin": "ETH",
+  "bar": 17253
+ },
+ {
+  "kind": "scored",
+  "coin": "LTC",
+  "bar": 11293
+ },
+ {
+  "kind": "scored",
+  "coin": "NEO",
+  "bar": 19159
+ },
+ {
+  "kind": "scored",
+  "coin": "ADA",
+  "bar": 13170
+ },
+ {
+  "kind": "scored",
+  "coin": "EOS",
+  "bar": 8283
+ },
+ {
+  "kind": "scored",
+  "coin": "TRX",
+  "bar": 12213
+ },
+ {
+  "kind": "scored",
+  "coin": "NEO",
+  "bar": 15531
+ },
+ {
+  "kind": "scored",
+  "coin": "ETH",
+  "bar": 9731
+ },
+ {
+  "kind": "scored",
+  "coin": "BNB",
+  "bar": 12872
+ },
+ {
+  "kind": "scored",
+  "coin": "ETH",
+  "bar": 19799
+ },
+ {
+  "kind": "scored",
+  "coin": "IOTA",
+  "bar": 11714
+ },
+ {
+  "kind": "scored",
+  "coin": "IOTA",
+  "bar": 13184
+ },
+ {
+  "kind": "scored",
+  "coin": "XLM",
+  "bar": 15810
+ },
+ {
+  "kind": "scored",
+  "coin": "ADA",
+  "bar": 9505
+ },
+ {
+  "kind": "scored",
+  "coin": "EOS",
+  "bar": 8700
+ },
+ {
+  "kind": "scored",
+  "coin": "ADA",
+  "bar": 15394
+ },
+ {
+  "kind": "scored",
+  "coin": "EOS",
+  "bar": 14215
+ },
+ {
+  "kind": "scored",
+  "coin": "ETH",
+  "bar": 18740
+ },
+ {
+  "kind": "scored",
+  "coin": "BNB",
+  "bar": 16435
+ },
+ {
+  "kind": "scored",
+  "coin": "TRX",
+  "bar": 9453
+ },
+ {
+  "kind": "scored",
+  "coin": "XRP",
+  "bar": 18567
+ },
+ {
+  "kind": "scored",
+  "coin": "ETH",
+  "bar": 15389
+ },
+ {
+  "kind": "scored",
+  "coin": "NEO",
+  "bar": 15649
+ },
+ {
+  "kind": "scored",
+  "coin": "ETC",
+  "bar": 13262
+ },
+ {
+  "kind": "scored",
+  "coin": "BTC",
+  "bar": 17592
+ },
+ {
+  "kind": "scored",
+  "coin": "ETC",
+  "bar": 13796
+ },
+ {
+  "kind": "scored",
+  "coin": "ADA",
+  "bar": 13849
+ },
+ {
+  "kind": "scored",
+  "coin": "ETC",
+  "bar": 16275
+ },
+ {
+  "kind": "scored",
+  "coin": "ETC",
+  "bar": 8038
+ },
+ {
+  "kind": "scored",
+  "coin": "NEO",
+  "bar": 15917
+ },
+ {
+  "kind": "scored",
+  "coin": "XLM",
+  "bar": 7912
+ },
+ {
+  "kind": "scored",
+  "coin": "ETC",
+  "bar": 14879
+ },
+ {
+  "kind": "scored",
+  "coin": "BTC",
+  "bar": 17454
+ },
+ {
+  "kind": "scored",
+  "coin": "BNB",
+  "bar": 11836
+ },
+ {
+  "kind": "scored",
+  "coin": "ETC",
+  "bar": 13946
+ },
+ {
+  "kind": "scored",
+  "coin": "NEO",
+  "bar": 17934
+ },
+ {
+  "kind": "scored",
+  "coin": "BTC",
+  "bar": 10233
+ },
+ {
+  "kind": "scored",
+  "coin": "ADA",
+  "bar": 13520
+ },
+ {
+  "kind": "scored",
+  "coin": "EOS",
+  "bar": 12799
+ },
+ {
+  "kind": "scored",
+  "coin": "NEO",
+  "bar": 9756
+ },
+ {
+  "kind": "scored",
+  "coin": "LTC",
+  "bar": 12198
+ },
+ {
+  "kind": "scored",
+  "coin": "BNB",
+  "bar": 16663
+ },
+ {
+  "kind": "scored",
+  "coin": "XRP",
+  "bar": 8997
+ },
+ {
+  "kind": "scored",
+  "coin": "BNB",
+  "bar": 10816
+ },
+ {
+  "kind": "scored",
+  "coin": "BTC",
+  "bar": 15812
+ },
+ {
+  "kind": "scored",
+  "coin": "ADA",
+  "bar": 12387
+ },
+ {
+  "kind": "scored",
+  "coin": "BNB",
+  "bar": 19404
+ },
+ {
+  "kind": "scored",
+  "coin": "ADA",
+  "bar": 18124
+ },
+ {
+  "kind": "scored",
+  "coin": "XRP",
+  "bar": 16160
+ },
+ {
+  "kind": "scored",
+  "coin": "IOTA",
+  "bar": 9809
+ },
+ {
+  "kind": "scored",
+  "coin": "ETC",
+  "bar": 16362
+ },
+ {
+  "kind": "scored",
+  "coin": "NEO",
+  "bar": 12255
+ },
+ {
+  "kind": "scored",
+  "coin": "ETC",
+  "bar": 14583
+ },
+ {
+  "kind": "scored",
+  "coin": "BTC",
+  "bar": 14816
+ },
+ {
+  "kind": "scored",
+  "coin": "LTC",
+  "bar": 17870
+ },
+ {
+  "kind": "scored",
+  "coin": "TRX",
+  "bar": 8277
+ },
+ {
+  "kind": "scored",
+  "coin": "ETC",
+  "bar": 12459
+ },
+ {
+  "kind": "scored",
+  "coin": "IOTA",
+  "bar": 10373
+ },
+ {
+  "kind": "scored",
+  "coin": "EOS",
+  "bar": 8944
+ },
+ {
+  "kind": "scored",
+  "coin": "EOS",
+  "bar": 13060
+ },
+ {
+  "kind": "scored",
+  "coin": "BTC",
+  "bar": 10143
+ },
+ {
+  "kind": "scored",
+  "coin": "NEO",
+  "bar": 12962
+ },
+ {
+  "kind": "scored",
+  "coin": "EOS",
+  "bar": 10733
+ },
+ {
+  "kind": "scored",
+  "coin": "NEO",
+  "bar": 14543
+ },
+ {
+  "kind": "scored",
+  "coin": "ETH",
+  "bar": 18379
+ },
+ {
+  "kind": "scored",
+  "coin": "LTC",
+  "bar": 16036
+ },
+ {
+  "kind": "scored",
+  "coin": "IOTA",
+  "bar": 12200
+ },
+ {
+  "kind": "scored",
+  "coin": "BNB",
+  "bar": 17501
+ }
+]

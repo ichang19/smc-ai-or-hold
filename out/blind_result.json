@@ -1,0 +1,172 @@
+{
+ "both_marked": 10,
+ "same": 0,
+ "within_one": 0,
+ "both_none": 0,
+ "ian_none_code_yes": 5,
+ "ian_yes_code_none": 5,
+ "ian_earlier": 10,
+ "ian_later": 0,
+ "rows": [
+  {
+   "chart": 1,
+   "up": false,
+   "ian": 5,
+   "code": 45,
+   "gap": 40,
+   "right_color": true
+  },
+  {
+   "chart": 2,
+   "up": true,
+   "ian": 14,
+   "code": 38,
+   "gap": 24,
+   "right_color": false
+  },
+  {
+   "chart": 3,
+   "up": false,
+   "ian": 16,
+   "code": 54,
+   "gap": 38,
+   "right_color": true
+  },
+  {
+   "chart": 4,
+   "up": false,
+   "ian": 15,
+   "code": 0,
+   "gap": null,
+   "right_color": true
+  },
+  {
+   "chart": 5,
+   "up": true,
+   "ian": 12,
+   "code": 0,
+   "gap": null,
+   "right_color": true
+  },
+  {
+   "chart": 6,
+   "up": false,
+   "ian": 17,
+   "code": 46,
+   "gap": 29,
+   "right_color": true
+  },
+  {
+   "chart": 7,
+   "up": false,
+   "ian": 18,
+   "code": 47,
+   "gap": 29,
+   "right_color": true
+  },
+  {
+   "chart": 8,
+   "up": true,
+   "ian": 0,
+   "code": 38,
+   "gap": null,
+   "right_color": null
+  },
+  {
+   "chart": 9,
+   "up": false,
+   "ian": 0,
+   "code": 39,
+   "gap": null,
+   "right_color": null
+  },
+  {
+   "chart": 10,
+   "up": false,
+   "ian": 3,
+   "code": 46,
+   "gap": 43,
+   "right_color": true
+  },
+  {
+   "chart": 11,
+   "up": true,
+   "ian": 28,
+   "code": 0,
+   "gap": null,
+   "right_color": true
+  },
+  {
+   "chart": 12,
+   "up": false,
+   "ian": 12,
+   "code": 0,
+   "gap": null,
+   "right_color": false
+  },
+  {
+   "chart": 13,
+   "up": true,
+   "ian": 11,
+   "code": 51,
+   "gap": 40,
+   "right_color": false
+  },
+  {
+   "chart": 14,
+   "up": true,
+   "ian": 0,
+   "code": 49,
+   "gap": null,
+   "right_color": null
+  },
+  {
+   "chart": 15,
+   "up": true,
+   "ian": 0,
+   "code": 46,
+   "gap": null,
+   "right_color": null
+  },
+  {
+   "chart": 16,
+   "up": true,
+   "ian": 37,
+   "code": 41,
+   "gap": 4,
+   "right_color": false
+  },
+  {
+   "chart": 17,
+   "up": false,
+   "ian": 56,
+   "code": 0,
+   "gap": null,
+   "right_color": true
+  },
+  {
+   "chart": 18,
+   "up": true,
+   "ian": 4,
+   "code": 40,
+   "gap": 36,
+   "right_color": true
+  },
+  {
+   "chart": 19,
+   "up": false,
+   "ian": 7,
+   "code": 53,
+   "gap": 46,
+   "right_color": true
+  },
+  {
+   "chart": 20,
+   "up": true,
+   "ian": 0,
+   "code": 45,
+   "gap": null,
+   "right_color": null
+  }
+ ]
+}

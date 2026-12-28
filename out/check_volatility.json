@@ -1,0 +1,47 @@
+{
+ "plain 4h": {
+  "trades": 910,
+  "smc_avg": -0.002666253743736302,
+  "random_avg": -0.0033842805313281203,
+  "random_95": [
+   -0.006335469228323063,
+   -0.0001553117664955328
+  ],
+  "share_as_good": 0.327,
+  "groups_drawn_alone": 38,
+  "groups": 730,
+  "volatility_at_trades": 0.020005966603952194,
+  "volatility_matched": 0.019917619858957264,
+  "volatility_quarter_average": 0.022338069639140017
+ },
+ "plain 1h": {
+  "trades": 3189,
+  "smc_avg": -0.0019283514710665187,
+  "random_avg": -0.002914249717744139,
+  "random_95": [
+   -0.0039260216395998505,
+   -0.002017289693302734
+  ],
+  "share_as_good": 0.014,
+  "groups_drawn_alone": 397,
+  "groups": 2562,
+  "volatility_at_trades": 0.010705622858523426,
+  "volatility_matched": 0.010644759941613935,
+  "volatility_quarter_average": 0.011031380236161499
+ },
+ "model picks": {
+  "trades": 1518,
+  "smc_avg": -0.0019631852808583154,
+  "random_avg": -0.0031265280906557333,
+  "random_95": [
+   -0.004589736247462839,
+   -0.0016103017754860174
+  ],
+  "share_as_good": 0.062,
+  "groups_drawn_alone": 168,
+  "groups": 1252,
+  "volatility_at_trades": 0.010924378748954139,
+  "volatility_matched": 0.01089036587578654,
+  "volatility_quarter_average": 0.011520745837019907
+ }
+}

@@ -1,0 +1,142 @@
+[
+ {
+  "size": "1h",
+  "coin": "ETH",
+  "bar": 18039,
+  "up": false,
+  "order_block": 45
+ },
+ {
+  "size": "1h",
+  "coin": "XLM",
+  "bar": 9004,
+  "up": true,
+  "order_block": 38
+ },
+ {
+  "size": "1h",
+  "coin": "TRX",
+  "bar": 4756,
+  "up": false,
+  "order_block": 54
+ },
+ {
+  "size": "1h",
+  "coin": "LTC",
+  "bar": 23725,
+  "up": false,
+  "order_block": null
+ },
+ {
+  "size": "1h",
+  "coin": "ADA",
+  "bar": 30327,
+  "up": true,
+  "order_block": null
+ },
+ {
+  "size": "1h",
+  "coin": "ETC",
+  "bar": 11722,
+  "up": false,
+  "order_block": 46
+ },
+ {
+  "size": "1h",
+  "coin": "IOTA",
+  "bar": 11205,
+  "up": false,
+  "order_block": 47
+ },
+ {
+  "size": "1h",
+  "coin": "TRX",
+  "bar": 10039,
+  "up": true,
+  "order_block": 38
+ },
+ {
+  "size": "4h",
+  "coin": "ETH",
+  "bar": 6770,
+  "up": false,
+  "order_block": 39
+ },
+ {
+  "size": "1h",
+  "coin": "XLM",
+  "bar": 11462,
+  "up": false,
+  "order_block": 46
+ },
+ {
+  "size": "1h",
+  "coin": "TRX",
+  "bar": 16045,
+  "up": true,
+  "order_block": null
+ },
+ {
+  "size": "4h",
+  "coin": "ADA",
+  "bar": 6902,
+  "up": false,
+  "order_block": null
+ },
+ {
+  "size": "1h",
+  "coin": "BTC",
+  "bar": 26487,
+  "up": true,
+  "order_block": 51
+ },
+ {
+  "size": "1h",
+  "coin": "TRX",
+  "bar": 6366,
+  "up": true,
+  "order_block": 49
+ },
+ {
+  "size": "4h",
+  "coin": "EOS",
+  "bar": 5435,
+  "up": true,
+  "order_block": 46
+ },
+ {
+  "size": "1h",
+  "coin": "XLM",
+  "bar": 3050,
+  "up": true,
+  "order_block": 41
+ },
+ {
+  "size": "1h",
+  "coin": "IOTA",
+  "bar": 25730,
+  "up": false,
+  "order_block": null
+ },
+ {
+  "size": "1h",
+  "coin": "XLM",
+  "bar": 6941,
+  "up": true,
+  "order_block": 40
+ },
+ {
+  "size": "1h",
+  "coin": "NEO",
+  "bar": 35151,
+  "up": false,
+  "order_block": 53
+ },
+ {
+  "size": "1h",
+  "coin": "TRX",
+  "bar": 5057,
+  "up": true,
+  "order_block": 45
+ }
+]
