@@ -136,3 +136,6 @@ which method is best.
      the first run.
    - Both runs are reported. The repeat was decided after seeing the first score, and the report says so.
    - Nothing is repeated after this, whatever it shows.
+5. 2026-12-29, result of the Opus 4.5 repeat (all 60 answers valid): +11.3% against an average of 11.5%
+   for random portfolios. 49.9% did as well, so it failed. Prediction ("beat both") was wrong. AI
+   testing on these weeks ends here.
