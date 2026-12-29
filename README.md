@@ -8,6 +8,8 @@ I believed in smart money concepts (SMC), a popular way of trading from chart pa
 
 ![Share of random trade sets that did as well as each strategy](images/random_share.png)
 
+**Full report:** [SMC, AI or Hold? Testing Trading Strategies against Random Trades](https://docs.google.com/document/d/14BvVxPVtqm7Y5C6d7I1dxAlsqkac1ch9OtjN-AselS8/edit)
+
 ## Results
 
 | Test | Data | Random sets that did as well | Passed? |
